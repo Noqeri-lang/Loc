@@ -1,4 +1,4 @@
-# Loc (noqeri-url)
+# Loc
 
 **URL processing.**
 
