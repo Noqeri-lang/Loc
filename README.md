@@ -1,6 +1,10 @@
-# noqeri-url
+# Loc ()
 
-Part of the Noqeri project ecosystem.
+**URL processing.**
+
+## Overview
+
+Loc parses, validates, constructs, and manipulates URLs and related location components.
 
 ## License
 
